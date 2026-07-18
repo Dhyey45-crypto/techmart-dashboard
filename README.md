@@ -1,5 +1,5 @@
 # TechMart — Live Dual-Panel Retail Dashboard
-🔗 [Launch the Live App](https://techmart-dashboard-7zayj6nwdusrv8xagksep4.streamlit.app/)
+## 🔗 [Launch the Live App](https://techmart-dashboard-7zayj6nwdusrv8xagksep4.streamlit.app/)
 
 An Amazon-inspired electronics storefront split into **two synchronized halves**:
 
